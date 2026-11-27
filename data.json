@@ -54,7 +54,8 @@
       "panel": "#24212E",
       "description": "Vanilla-near practice PvP network with hub, FFA, duels and a practice NPC.",
       "crew": ["v4we"],
-      "ip": "nerix.net"
+      "ip": "nerix.net",
+      "link": "https://web.nerix.net"
     }
   ]
 }
